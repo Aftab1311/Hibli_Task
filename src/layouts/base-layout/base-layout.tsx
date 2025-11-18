@@ -15,8 +15,13 @@ const BaseLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     () => [
       {
         key: '/',
-        label: <Link to="/">Dashboard</Link>,
+        label: <Link to="/">Home</Link>,
         icon: <HomeOutlined />,
+      },  
+      {
+        key: '/users/list',
+        label: <Link to="/users/list">Users List</Link>,
+        icon: <UserOutlined />,
       },
     ],
     [],
@@ -27,7 +32,7 @@ const BaseLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <Layout.Header className={classes['app-header']}>
         <Link to="/" className={`${classes['app-logo-wrapper']} tw:mr-4`}>
           <div className={classes['demo-logo']} />
-          <div className="tw:text-white tw:text-2xl tw:font-bold">
+          <div className="tw:text-white tw:text-2xl ">
             UserManager
           </div>
         </Link>
